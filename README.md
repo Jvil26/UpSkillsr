@@ -2,7 +2,7 @@
 
 **UpSkillsr** is a full-stack skill journaling web app that helps users log, reflect on, and accelerate their learning journey. With AI-generated summaries, AWS-backed authentication and media handling, users can easily track skill development over time.
 
-Check it out: https://www.upskillsr.com/
+Check it out: https://www.upskillsr.com/ (Site is currently unavailable due to this project being for learning purposes and AWS monthly costs)
 
 ## Features
 
